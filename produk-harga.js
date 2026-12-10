@@ -237,7 +237,6 @@ var PRODUCTS = {
       { name: "5GB 7 Hari", gb: "5GB", hari: "7 Hari", harga: 17000, label: "Rp17.000" },
 
       { name: "10GB 5 Hari (list promo)", gb: "10GB", hari: "5 Hari", harga: 17000, label: "Rp17.000" },
-      { name: "13GB 5 Hari (list promo)", gb: "13GB", hari: "5 Hari", harga: 20000, label: "Rp20.000" },
       { name: "10GB 7 Hari", gb: "10GB", hari: "7 Hari", harga: 25000, label: "Rp25.000" },
       { name: "14GB 7 Hari", gb: "14GB", hari: "7 Hari", harga: 27000, label: "Rp27.000" },
       { name: "12GB 14 Hari", gb: "12GB", hari: "14 Hari", harga: 30000, label: "Rp30.000" },
